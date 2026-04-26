@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Student Enrollment Form</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="shell">
+    <section class="card">
+      <div class="eyebrow">School DB · STUDENT_TABLE</div>
+      <h1>Student Enrollment Form</h1>
+      <p class="subtitle">Look up a Roll No to create or edit a student record.</p>
+
+      <div class="status" id="status" aria-live="polite">Enter Roll No to begin.</div>
+
+      <form id="studentForm" autocomplete="off" novalidate>
+        <div class="grid">
+          <label>
+            <span>Roll No.</span>
+            <input id="rollNo" name="rollNo" type="text" placeholder="Roll No." />
+          </label>
+
+          <label>
+            <span>Full Name</span>
+            <input id="fullName" name="fullName" type="text" placeholder="Full Name" disabled />
+          </label>
+
+          <label>
+            <span>Class</span>
+            <input id="studentClass" name="studentClass" type="text" placeholder="Class" disabled />
+          </label>
+
+          <label>
+            <span>Birth Date</span>
+            <input id="birthDate" name="birthDate" type="date" disabled />
+          </label>
+
+          <label class="full-width">
+            <span>Address</span>
+            <textarea id="address" name="address" rows="3" placeholder="Address" disabled></textarea>
+          </label>
+
+          <label>
+            <span>Enrollment Date</span>
+            <input id="enrollmentDate" name="enrollmentDate" type="date" disabled />
+          </label>
+        </div>
+
+        <div class="actions">
+          <button id="saveBtn" type="button" disabled>Save</button>
+          <button id="updateBtn" type="button" disabled>Update</button>
+          <button id="resetBtn" type="button" disabled>Reset</button>
+        </div>
+      </form>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
